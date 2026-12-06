@@ -1,0 +1,48 @@
+.no-print {
+    display: block;
+}
+
+/* CSS KHUSUS OTOMATIS AKTIF SAAT TOMBOL CETAK / SAVE PDF DIKLIK */
+@media print {
+
+    /* 1. Sembunyikan total sidebar dan form filter atas */
+    .no-print,
+    .sidebar,
+    form {
+        display: none !important;
+    }
+
+    /* 2. Reset total margin luar konten agar memenuhi kertas */
+    body,
+    .content {
+        background: #ffffff;
+        padding: 0 !important;
+        margin: 0 !important;
+        width: 100% !important;
+    }
+
+    /* 3. Atur ukuran kotak laporan agar pas 1 halaman penuh */
+    .laporan-box {
+        border: none !important;
+        box-shadow: none !important;
+        padding: 10px 0 0 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    /* 4. Kecilkan sedikit ukuran font tabel agar baris data menciut rapat */
+    table {
+        font-size: 11px !important;
+        margin-top: 10px !important;
+    }
+
+    th,
+    td {
+        padding: 6px 8px !important;
+    }
+
+    /* 5. Jaga agar posisi tanda tangan tidak meloncat terlalu jauh */
+    .laporan-box div[style*="margin-top:50px"] {
+        margin-top: 30px !important;
+    }
+}

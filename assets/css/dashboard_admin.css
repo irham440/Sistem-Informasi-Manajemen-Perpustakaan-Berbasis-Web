@@ -1,0 +1,61 @@
+.card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.card-click {
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+
+.card-click:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 20px rgba(59, 130, 246, 0.08);
+    border-color: #3b82f6;
+}
+
+.card-danger-click:hover {
+    box-shadow: 0 12px 20px rgba(239, 68, 68, 0.1);
+    border-color: #ef4444 !important;
+}
+
+/* Gaya Tambahan Khusus Kotak Profil Petugas Ringkas */
+.profile-card {
+    background: #ffffff;
+    padding: 24px 30px;
+    border-radius: 20px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.01);
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.profile-avatar {
+    width: 55px;
+    height: 55px;
+    background: #eff6ff;
+    color: #3b82f6;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: 700;
+    border: 1px solid #bfdbfe;
+}
+
+.profile-details h4 {
+    margin: 0 0 4px 0;
+    font-size: 16px;
+    color: #0f172a;
+    font-weight: 700;
+}
+
+.profile-details p {
+    margin: 0;
+    font-size: 13px;
+    color: #64748b;
+}

@@ -1,0 +1,162 @@
+/* 1. Rombak kontainer utama papan agar memaksa anak kolomnya sama tinggi */
+.kanban-board {
+    display: flex;
+    gap: 24px;
+    align-items: stretch;
+    /* MENGUNCI kolom kanan & kiri agar selalu sama tinggi */
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* 2. Sesuaikan border dan background lajur kolom */
+.kanban-column {
+    flex: 1;
+    background: #ffffff;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    padding: 20px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.01);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    /* Membuat isi kolom mengalir ke bawah */
+}
+
+.kanban-column h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #f1f5f9;
+}
+
+.column-aktif h3 {
+    color: #2563eb;
+    border-color: #bfdbfe;
+}
+
+.column-selesai h3 {
+    color: #10b981;
+    border-color: #bbf7d0;
+}
+
+/* 3. Atur wadah wrapper kartu agar fleksibel menghabiskan tinggi kolom */
+.kanban-cards-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    flex-grow: 1;
+    /* Memaksa wadah kartu menarik tinggi ke bawah agar sejajar */
+    min-height: 250px;
+    /* Batas tinggi minimal dasar */
+}
+
+
+/* Kartu Kanban Satuan */
+.kanban-card {
+    background: #f8fafc;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    padding: 16px;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.kanban-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.03);
+}
+
+.kanban-card img {
+    width: 40px;
+    height: 55px;
+    object-fit: contain;
+    background: #ffffff;
+    border-radius: 4px;
+    border: 1px solid #cbd5e1;
+}
+
+.card-info {
+    flex: 1;
+}
+
+.card-info strong {
+    display: block;
+    font-size: 14px;
+    color: #0f172a;
+    line-height: 1.4;
+    margin-bottom: 4px;
+}
+
+.card-info p {
+    margin: 0;
+    font-size: 12px;
+    color: #64748b;
+}
+
+.card-badge-denda {
+    font-size: 11px;
+    font-weight: 700;
+    background: #fef2f2;
+    color: #ef4444;
+    padding: 3px 8px;
+    border-radius: 6px;
+    border: 1px solid #fee2e2;
+    display: inline-block;
+    margin-top: 6px;
+}
+
+.kanban-pagination {
+    display: flex;
+    justify-content: center;
+    gap: 4px;
+    margin-top: auto;
+    padding-top: 15px;
+    border-top: 1px solid #f1f5f9;
+}
+
+.kanban-pagination a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 28px;
+    height: 28px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #475569;
+    text-decoration: none;
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    border-radius: 6px;
+    transition: all 0.2s;
+}
+
+.kanban-pagination a:hover {
+    border-color: #3b82f6;
+    color: #3b82f6;
+}
+
+.kanban-pagination a.active-page {
+    background: #3b82f6;
+    color: #ffffff;
+    border-color: #3b82f6;
+}
+
+.kanban-pagination span.disabled {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 28px;
+    height: 28px;
+    font-size: 12px;
+    color: #94a3b8;
+    background: #f1f5f9;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    cursor: not-allowed;
+}

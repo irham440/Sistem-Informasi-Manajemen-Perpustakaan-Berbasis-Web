@@ -1,0 +1,446 @@
+/* Google Fonts */
+@import url('https://googleapis.com');
+
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f1f5f9;
+    color: #0f172a;
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 260px;
+    background: #ffffff;
+    color: #0f172a;
+    height: 100vh;
+    padding: 30px 24px;
+    box-sizing: border-box;
+    position: fixed;
+    left: 0;
+    top: 0;
+    box-shadow: 4px 0 20px rgba(15, 23, 42, 0.04);
+    /* Bayangan halus */
+    border-right: 1px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar h3 {
+    font-size: 22px;
+    font-weight: 800;
+    margin-top: 0;
+    margin-bottom: 35px;
+    letter-spacing: -0.5px;
+    background: linear-gradient(to right, #3b82f6, #2563eb);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Area Konten Utama */
+.content {
+    margin-left: 260px;
+    flex: 1;
+    padding: 40px 50px;
+    box-sizing: border-box;
+}
+
+/* Kartu Statistik Dashboard */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+    margin-bottom: 40px;
+}
+
+.sidebar h3 {
+    font-size: 22px;
+    font-weight: 800;
+    margin-top: 0;
+    margin-bottom: 35px;
+    letter-spacing: -0.5px;
+    background: linear-gradient(to right, #3b82f6, #2563eb);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    /* Efek teks gradasi gradien */
+}
+
+.btn:hover {
+    background: #2563eb;
+}
+
+.btn-success {
+    background: #10b981;
+}
+
+.btn-success:hover {
+    background: #059669;
+}
+
+.btn-danger {
+    background: #fee2e2;
+    padding: 6px 14px;
+    font-size: 13px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #ef4444;
+    font-weight: 600;
+}
+
+.btn-danger:hover {
+    background: #fca5a5;
+    color: #b91c1c;
+}
+
+
+.sidebar a {
+    display: flex;
+    align-items: center;
+    color: #64748b;
+    padding: 12px 16px;
+    text-decoration: none;
+    border-radius: 10px;
+    margin-bottom: 6px;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+/* Menu Aktif / Disentuh Kursor */
+.sidebar a:hover,
+.sidebar a.active {
+    background: #eff6ff;
+    /* Warna latar biru muda transparan */
+    color: #2563eb;
+    /* Warna teks ikon menjadi biru tegas */
+}
+
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 24px;
+}
+
+.header h2 {
+    font-size: 26px;
+    font-weight: 800;
+    margin: 0;
+    letter-spacing: -0.5px;
+    color: #0f172a;
+}
+
+
+
+.card {
+    background: #ffffff;
+    padding: 26px;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.01), 0 1px 3px rgba(0, 0, 0, 0.02);
+    border: 1px solid #e2e8f0;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.03);
+}
+
+.card h3 {
+    margin: 0 0 10px 0;
+    font-size: 13px;
+    color: #64748b;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.card h2 {
+    margin: 0;
+    font-size: 36px;
+    font-weight: 800;
+    color: #1e3a8a;
+    /* Warna biru navy tua agar kontras */
+}
+
+/* Desain Komponen Tabel Data CRUD */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #ffffff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.01);
+    border: 1px solid #e2e8f0;
+}
+
+th {
+    background-color: #f8fafc;
+    color: #64748b;
+    font-weight: 700;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.75px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+th,
+td {
+    padding: 18px 24px;
+    text-align: left;
+}
+
+
+
+td {
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 14px;
+    color: #334155;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tr:hover td {
+    background-color: #f8fafc;
+    /* Efek highlight baris saat disorot kursor */
+}
+
+.thumb-cover {
+    width: 45px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.badge-kat {
+    background: #e0f2fe;
+    color: #0369a1;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Form Komponen */
+.form-card {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 20px;
+    border: 1px solid #e2e8f0;
+    max-width: 600px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.01);
+}
+
+.form-group {
+    margin-bottom: 24px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 700;
+    font-size: 14px;
+    color: #334155;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    box-sizing: border-box;
+    font-size: 14px;
+    outline: none;
+    font-family: inherit;
+    color: #0f172a;
+    background-color: #f8fafc;
+    transition: border-color 0.2s, background-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #3b82f6;
+    background-color: #ffffff;
+}
+
+.dropdown-menu-content {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 100%;
+    margin-top: 4px;
+    background-color: #ffffff;
+    min-width: 160px;
+    box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    z-index: 1000;
+    overflow: hidden;
+    padding: 4px 0;
+}
+
+/* Tombol Aksi */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    padding: 11px 20px;
+    background: #3b82f6;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+
+/* Filter Box */
+.filter-box {
+    background: #ffffff;
+    padding: 16px 24px;
+    border-radius: 16px;
+    margin-bottom: 25px;
+    border: 1px solid #e2e8f0;
+}
+
+.filter-box select {
+    width: auto;
+    padding: 8px 16px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    background-color: #f8fafc;
+}
+
+
+
+/* --- Kotak Jam Digital Premium Panel Admin --- */
+.clock-container {
+    background: #ffffff;
+    padding: 10px 20px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.01);
+}
+
+.clock-time {
+    font-size: 16px;
+    font-weight: 700;
+    color: #2563eb;
+    /* Warna biru cerah utama */
+    font-variant-numeric: tabular-nums;
+    /* Mengunci angka agar tidak bergeser */
+    letter-spacing: 0.5px;
+}
+
+.clock-badge {
+    background: #eff6ff;
+    color: #2563eb;
+    padding: 3px 8px;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    border: 1px solid #bfdbfe;
+}
+
+
+
+
+/* =========================================================================
+   COMPONENTS: DROPDOWN MENU MELAYANG PREMIUN ANTI-TABRAKAN
+   ========================================================================= */
+.action-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.btn-trigger {
+    background: #f1f5f9;
+    color: #475569;
+    border: 1px solid #cbd5e1;
+    padding: 7px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+
+.btn-trigger:hover {
+    background: #e2e8f0;
+    color: #0f172a;
+    border-color: #94a3b8;
+}
+
+/* Kotak Konten Menu yang Melayang (Dropdown Box) */
+.dropdown-menu-content {
+    display: none;
+    /* Tersembunyi secara default */
+    position: absolute;
+    right: 0;
+    top: 100%;
+    margin-top: 4px;
+    background-color: #ffffff;
+    min-width: 160px;
+    box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    z-index: 1000;
+    overflow: hidden;
+    padding: 4px 0;
+}
+
+/* Baris Menu Pilihan di Dalam Dropdown */
+.dropdown-menu-content a {
+    color: #334155;
+    padding: 10px 16px;
+    text-decoration: none;
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: left;
+    transition: background 0.15s ease, color 0.15s ease;
+}
+
+.dropdown-menu-content a:hover {
+    background-color: #eff6ff;
+    /* Warna biru muda transparan */
+    color: #2563eb;
+}
+
+/* Kelas Trigger Utama untuk Memunculkan Menu via JavaScript */
+.show-menu {
+    display: block !important;
+}
+
+/* =========================================================================
+   SOLUSI ANTI-TERPOTONG: MENGUBAH DROPDOWN BAWAH MENJADI DROPUP (KE ATAS)
+   ========================================================================= */
+
+/* Deteksi jika baris tabel berada di urutan akhir, maka dropdown akan membuka ke atas */
+table tr:nth-last-child(-n+2) .dropdown-menu-content {
+    top: auto;        /* Membatalkan posisi menempel di bawah tombol */
+    bottom: 100%;     /* Memaksa kotak menu melayang naik ke atas tombol */
+    margin-top: 0;
+    margin-bottom: 4px; /* Memberi jarak spasi halus di atas tombol */
+    box-shadow: 0 -10px 25px -5px rgba(15, 23, 42, 0.08); /* Arah bayangan disesuaikan ke atas */
+}

@@ -1,0 +1,53 @@
+/* Google Fonts */
+@import url('https://googleapis.com');
+
+/* Tautan Kontak WhatsApp Modern */
+.wa-link {
+    display: inline-flex;
+    align-items: center;
+    background: #ecfdf5;
+    color: #065f46;
+    padding: 6px 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 13px;
+    border: 1px solid #d1fae5;
+    transition: all 0.2s ease;
+}
+
+.wa-link:hover {
+    background: #d1fae5;
+    color: #047857;
+}
+
+/* Tautan Email Text Style */
+.email-text {
+    color: #2563eb;
+    font-weight: 500;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.email-text:hover {
+    text-decoration: underline;
+}
+
+/* Badge Peran Statis */
+.badge-status {
+    background: #f1f5f9;
+    color: #475569;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    border: 1px solid #e2e8f0;
+}
+
+/* Penyesuaian Kolom Aksi di Tabel Anggota */
+.aksi-group {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+}

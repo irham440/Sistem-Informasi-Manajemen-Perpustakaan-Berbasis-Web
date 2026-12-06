@@ -1,0 +1,346 @@
+/* Google Fonts */
+@import url('https://googleapis.com');
+
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8fafc;
+    color: #0f172a;
+    display: block;
+}
+
+/* Navigasi Atas */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #ffffff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar .menu a:hover, .navbar .menu a.active {
+    background: #eff6ff; /* Warna latar biru muda transparan */
+    color: #2563eb; /* Warna teks ikon menjadi biru tegas */
+}
+
+
+.navbar .logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: #3b82f6;
+    text-decoration: none;
+    letter-spacing: -0.5px;
+}
+
+.navbar .menu a {
+    margin-left: 30px;
+    text-decoration: none;
+    color: #64748b;
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.navbar .menu a:hover {
+    color: #3b82f6;
+}
+
+.navbar .btn-login {
+    background: #3b82f6;
+    color: white !important;
+    padding: 10px 22px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.navbar .btn-login:hover {
+    background: #2563eb !important;
+}
+
+/* Penataan Konten Katalog */
+.section {
+    padding: 50px 8%;
+}
+
+.section-title {
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.section-title h2 {
+    font-size: 32px;
+    font-weight: 800;
+    color: #0f172a;
+    margin: 0 0 10px 0;
+    letter-spacing: -0.5px;
+}
+
+.section-title p {
+    color: #64748b;
+    font-size: 16px;
+    margin: 0;
+}
+
+/* Kotak Pencarian & Penyaringan (Search & Filter) */
+.search-filter-wrapper {
+    background: #ffffff;
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.02);
+    border: 1px solid #e2e8f0;
+    margin-bottom: 40px;
+}
+
+.search-filter-wrapper form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+}
+
+.search-filter-wrapper input[type="text"], 
+.search-filter-wrapper select {
+    padding: 11px 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+.search-filter-wrapper input[type="text"] {
+    flex: 2;
+    min-width: 250px;
+}
+
+.search-filter-wrapper select {
+    flex: 1;
+    min-width: 180px;
+}
+
+/* Grid Kartu Buku Visual */
+.book-grid {
+    display: grid;
+    /* GANTI auto-fit MENJADI auto-fill agar ukuran kartu tetap konsisten 300px */
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+
+.book-card {
+    background: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.02);
+    border: 1px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.05);
+}
+
+.book-cover-box {
+    height: 280px;          /* Menambah tinggi kotak pajangan */
+    background: #f8fafc;    /* Latar abu-abu sangat lembut yang bersih */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 16px 10px 0 10px; /* Memberi ruang napas di atas dan samping */
+    box-sizing: border-box;
+}
+
+/* Rombak gambar agar terkunci utuh secara vertikal */
+.book-cover-box img {
+    width: auto;            /* Lebar mengikuti proporsi asli buku */
+    height: 100%;           /* Tinggi penuh mengunci batas kotak */
+    object-fit: contain;    /* Menjamin gambar asli utuh 100% tanpa terpotong */
+    border-radius: 8px;     /* Memberi sudut membulat tipis yang elegan */
+    box-shadow: 0 4px 10px rgba(15, 23, 42, 0.08); /* Efek bayangan timbul */
+}
+
+.book-details {
+    padding: 24px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.book-badge {
+    background: #e0f2fe;
+    color: #0369a1;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 600;
+    align-self: flex-start;
+}
+
+.book-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 12px 0 6px 0;
+}
+
+.book-title a {
+    text-decoration: none;
+    color: #0f172a;
+    transition: color 0.2s ease;
+}
+
+.book-title a:hover {
+    color: #3b82f6;
+}
+
+.book-author {
+    margin: 0 0 12px 0;
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+.book-desc {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.book-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #f1f5f9;
+    padding-top: 16px;
+    margin-top: auto;
+}
+
+.status-stok {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Komponen Tombol Standar */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    padding: 11px 22px;
+    background: #3b82f6;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.btn:hover {
+    background: #2563eb;
+}
+
+.btn-danger {
+    background: #fef2f2;
+    color: #ef4444;
+    border: 1px solid #fee2e2;
+}
+
+.btn-danger:hover {
+    background: #fee2e2;
+}
+
+/* Navigasi Pembagi Halaman (Pagination Bar) */
+.pagination-bar {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 50px;
+}
+
+.pagination-bar a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: #475569;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.2s ease;
+    box-sizing: border-box;
+}
+
+.pagination-bar a:hover {
+    border-color: #3b82f6;
+    color: #3b82f6;
+    background: #f8fafc;
+}
+
+.pagination-bar a.active-page {
+    background: #3b82f6;
+    color: #ffffff;
+    border-color: #3b82f6;
+}
+
+.pagination-bar a.disabled-page {
+    background: #f1f5f9;
+    color: #94a3b8;
+    border-color: #e2e8f0;
+    cursor: not-allowed;
+}
+
+
+
+/* --- Tambahan Kotak Jam Digital Khusus Navbar Publik --- */
+/* --- Kotak Jam Digital Khusus Halaman Depan Katalog --- */
+.katalog-clock-box {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #ffffff;
+    padding: 8px 16px;
+    border-radius: 30px; /* Membuat bentuk oval melengkung halus */
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02);
+    margin-bottom: 20px; /* Memberi jarak ke judul bawah */
+}
+
+.katalog-clock-time {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1e3a8a;
+    font-variant-numeric: tabular-nums;
+}
+
+.katalog-clock-label {
+    font-size: 10px;
+    font-weight: 800;
+    color: #10b981; /* Warna hijau indikator aktif */
+    background: #ecfdf5;
+    padding: 3px 8px;
+    border-radius: 20px;
+    text-transform: uppercase;
+}
+

@@ -1,0 +1,111 @@
+
+@import url('https://googleapis.com');
+
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8fafc;
+    color: #0f172a;
+}
+
+/* Navigasi Atas */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #ffffff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+}
+.navbar .logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: #3b82f6;
+    text-decoration: none;
+}
+
+.navbar .menu a:hover, .navbar .menu a.active {
+    background: #eff6ff; /* Warna latar biru muda transparan */
+    color: #2563eb; /* Warna teks ikon menjadi biru tegas */
+}
+
+
+.navbar .menu a {
+    margin-left: 30px;
+    text-decoration: none;
+    color: #64748b;
+    font-weight: 500;
+}
+
+/* Wadah Konten */
+.riwayat-container {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.search-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.02);
+    margin-bottom: 35px;
+}
+
+.search-box {
+    display: flex;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 12px 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+}
+.search-box input:focus {
+    border-color: #3b82f6;
+}
+
+/* Tabel Riwayat */
+.result-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid #e2e8f0;
+}
+.result-table th, .result-table td {
+    padding: 16px 20px;
+    text-align: left;
+}
+.result-table th {
+    background: #f8fafc;
+    color: #64748b;
+    font-weight: 700;
+    font-size: 12px;
+    text-transform: uppercase;
+    border-bottom: 1px solid #e2e8f0;
+}
+.result-table td {
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 14px;
+}
+.result-table tr:last-child td {
+    border-bottom: none;
+}
+
+.badge-status {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+}
